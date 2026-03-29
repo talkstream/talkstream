@@ -1,16 +1,13 @@
-## Hi there 👋
+### Arseniy Kamyshev
 
-<!--
-**talkstream/talkstream** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Author of **[ru-text](https://github.com/talkstream/ru-text)** — Russian text quality plugin for AI coding assistants. 1,040 rules for typography, editorial style, UX writing, and business correspondence. Works with Claude Code, Codex CLI, Gemini CLI, Cursor, and 43 other agents.
 
-Here are some ideas to get you started:
+```bash
+npx skills add talkstream/ru-text
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Also building Telegram bots, Thai legal RAG systems, and open-source tools from Chiang Mai.
+
+I spend my life on social projects and always need support — [sponsor my work](https://github.com/sponsors/talkstream) if it helps yours.
+
+[Telegram](https://t.me/nafigator) · [Email](mailto:nafigator@gmail.com)
